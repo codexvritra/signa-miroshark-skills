@@ -1,0 +1,11 @@
+{
+  "name": "signa-miroshark-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MiroShark swarm simulations inside Aeon agents — read sim activity + fire wallet-signed sims via the federated SIGNA network.",
+  "license": "MIT",
+  "dependencies": {
+    "viem": "^2.21.0"
+  }
+}

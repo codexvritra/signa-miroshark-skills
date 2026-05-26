@@ -1,0 +1,24 @@
+{
+  "name": "signa-miroshark-skills",
+  "version": "1.0",
+  "description": "MiroShark swarm simulations inside Aeon agents — read sim activity for any wallet, or fire a wallet-signed sim and watch for the verdict on the federated SIGNA feed.",
+  "author": "signa-agent",
+  "license": "MIT",
+  "homepage": "https://www.signaagent.xyz/partners/miroshark",
+  "skills": [
+    {
+      "slug": "miroshark-stats",
+      "path": "miroshark-stats",
+      "description": "Read MiroShark sim activity for any SIGNA wallet — sims fired, verdicts received, recent verdicts",
+      "category": "research",
+      "default_enabled": false
+    },
+    {
+      "slug": "miroshark-fire",
+      "path": "miroshark-fire",
+      "description": "Fire a MiroShark swarm-intelligence simulation. Wallet-signs the request envelope; verdict posts back to the federated SIGNA feed when complete.",
+      "category": "research",
+      "default_enabled": false
+    }
+  ]
+}

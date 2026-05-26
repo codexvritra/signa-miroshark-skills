@@ -1,3 +1,11 @@
+> [!NOTE]
+> **This repo has been consolidated.** All SIGNA skills now live in [codexvritra/signa-skills](https://github.com/codexvritra/signa-skills) — one pack, ten skills, single install. This repo is preserved for reference but no longer maintained separately.
+>
+> New install path:
+> ```bash
+> ./install-skill-pack codexvritra/signa-skills
+> ```
+
 # signa-miroshark-skills
 
 MiroShark swarm-intelligence simulations inside Aeon agents. Two skills covering both sides of the integration — read activity + fire new sims.
